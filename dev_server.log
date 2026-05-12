@@ -517,3 +517,9 @@ Import trace for requested module:
 <w>  at file dependencies /app/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
 <w>  at file /app/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
 <w>  at resolve commonjs /app/node_modules/next/dist/build/webpack/loaders/next-route-loader/index.js
+ ⚠ Found a change in next.config.ts. Restarting the server to apply the changes...
+   ▲ Next.js 15.0.3
+   - Local:        http://localhost:3000
+
+ ✓ Starting...
+ ✓ Ready in 3.7s
